@@ -1,0 +1,12 @@
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 15.456825971603394, "tok_s": 4.140565476869443, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 19.713483810424805, "tok_s": 3.2465088675070097, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 15.349305629730225, "tok_s": 4.169569721514812, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 19.586987257003784, "tok_s": 3.2674754499120486, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 14.025891304016113, "tok_s": 4.562989874424202, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 19.01110529899597, "tok_s": 3.3664533962357264, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 14.682600259780884, "tok_s": 4.358900934959807, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 18.809136629104614, "tok_s": 3.4026016856599677, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 14.220941543579102, "tok_s": 4.500405251218872, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 18.623594045639038, "tok_s": 3.4365010235490208, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 14.221966743469238, "tok_s": 4.500080836526281, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 18.59539294242859, "tok_s": 3.4417126972333554, "hit": 0, "output": "42 rem lorem lorem lorem lorem lorem"}

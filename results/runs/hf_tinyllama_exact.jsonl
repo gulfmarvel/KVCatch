@@ -1,0 +1,5 @@
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "new": 64, "elapsed_s": 2.7014966011047363, "tok_s": 23.69057209763957, "hit": 0, "output": "L,L,L,L,"}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "new": 64, "elapsed_s": 1.3430805206298828, "tok_s": 47.651647847580314, "hit": 0, "output": "L,L,L,L,"}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "new": 64, "elapsed_s": 1.3591840267181396, "tok_s": 47.0870748492632, "hit": 0, "output": "L,L,L,L,"}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "new": 64, "elapsed_s": 1.327712059020996, "tok_s": 48.20322265295319, "hit": 0, "output": "L,L,L,L,"}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "new": 64, "elapsed_s": 1.3383853435516357, "tok_s": 47.81881414672772, "hit": 0, "output": "L,L,L,L,"}

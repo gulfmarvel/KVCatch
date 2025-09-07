@@ -1,0 +1,8 @@
+/.git
+/.mamba/
+/venv/
+/.hf_home/
+/.cache/
+/logs/vllm_server_*.pid
+*.pyc
+__pycache__/

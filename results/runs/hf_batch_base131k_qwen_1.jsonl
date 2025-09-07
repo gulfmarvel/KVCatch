@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 131000, "new": 64, "elapsed_s": 47.88022422790527, "tok_s": 1.3366687611019978, "bytes_per_tok": 57344, "konly_ratio": null, "hit": 0, "output": " lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem l"}

@@ -1,0 +1,98 @@
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 22.215904235839844, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 24.346781730651855, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 20.29832124710083, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 20.601788997650146, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 24.42014479637146, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 20.416358947753906, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 8192, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 20.256645679473877, "gpu_mem": 2273934336}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 1.2600038051605225, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.2274181842803955, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.22071051597595215, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 0.21938610076904297, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 0.22309517860412598, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 0.21729063987731934, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 0.2180023193359375, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 0.21750998497009277, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.22429180145263672, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.21739745140075684, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 0.21994924545288086, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 0.22045516967773438, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 0.21563291549682617, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 0.2169642448425293, "gpu_mem": 2273592320}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 2.881673574447632, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 1.4371917247772217, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 1.884425163269043, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 1.879077672958374, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 1.4719781875610352, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 1.879443883895874, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 1.4788603782653809, "gpu_mem": 17257875456}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 1.209230661392212, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.21632599830627441, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.2162306308746338, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 0.21641826629638672, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 0.21591687202453613, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 0.21697616577148438, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 0.21595096588134766, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 0.21581315994262695, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.21926093101501465, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.21592307090759277, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 0.21607375144958496, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 0.21894574165344238, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 0.2162189483642578, "gpu_mem": 2273592320}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 0.21551966667175293, "gpu_mem": 2273592320}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 2.931447744369507, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 1.4484829902648926, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 1.8943674564361572, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 1.8925926685333252, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 1.4788618087768555, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 1.8870749473571777, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 1.485889196395874, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 1.8728091716766357, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 1.4836535453796387, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 1.8893094062805176, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 1.4884161949157715, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 2.2301292419433594, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 1.4734134674072266, "gpu_mem": 17257875456}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 1.884093999862671, "gpu_mem": 17257875456}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 1.075117826461792, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.16922378540039062, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.16778850555419922, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 0.1669619083404541, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 0.16967082023620605, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 0.16625404357910156, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 0.16579675674438477, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 0.16641449928283691, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.16631031036376953, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.16866230964660645, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 8589934592, "mode": "EXACT", "elapsed_s": 0.16654682159423828, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 17179869184, "mode": "EXACT", "elapsed_s": 0.16642451286315918, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 34359738368, "mode": "EXACT", "elapsed_s": 0.1663343906402588, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "arch": "llama", "ctx": 2048, "capB": 68719476736, "mode": "EXACT", "elapsed_s": 0.1657872200012207, "gpu_mem": 2275689472, "bytes_per_tok": 22528}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 1.403228998184204, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.47638702392578125, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.4726684093475342, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 0.4737522602081299, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 0.4717824459075928, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 0.47133445739746094, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 0.4726574420928955, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 0.47083210945129395, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.47297167778015137, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.4720458984375, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 0.47054433822631836, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 0.4718315601348877, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 0.4706294536590576, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 0.47014594078063965, "gpu_mem": 17302964224, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 1.8909797668457031, "tok_s": 16.922444417995234, "gpu_mem": 17302964224, "peak_mem": 25269235200, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.9898471832275391, "tok_s": 32.32822251982311, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.9894242286682129, "tok_s": 32.34204204102897, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 0.9870538711547852, "tok_s": 32.41970973941088, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 0.9864368438720703, "tok_s": 32.439988630584885, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 0.9861104488372803, "tok_s": 32.45072601931264, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 0.986504316329956, "tok_s": 32.43776988127943, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 1073741824, "mode": "EXACT", "elapsed_s": 0.9859213829040527, "tok_s": 32.456948956460714, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 2147483648, "mode": "EVICT", "elapsed_s": 0.9883091449737549, "tok_s": 32.37853273213391, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 4294967296, "mode": "EVICT", "elapsed_s": 0.9880557060241699, "tok_s": 32.3868379129802, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 8589934592, "mode": "EVICT", "elapsed_s": 0.9892747402191162, "tok_s": 32.346929218987505, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 17179869184, "mode": "EVICT", "elapsed_s": 0.9888899326324463, "tok_s": 32.359516407266185, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 34359738368, "mode": "EVICT", "elapsed_s": 0.9862494468688965, "tok_s": 32.44615254446252, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 8192, "capB": 68719476736, "mode": "EVICT", "elapsed_s": 0.9939525127410889, "tok_s": 32.19469702003315, "gpu_mem": 17302964224, "peak_mem": 25269300736, "bytes_per_tok": 57344}

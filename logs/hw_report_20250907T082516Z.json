@@ -1,0 +1,12 @@
+{
+  "timestamp": "20250907T082516Z",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.39",
+  "python": "Python 3.12.11",
+  "uname": "Linux bd8f87f47343 5.15.0-139-generic #149~20.04.1-Ubuntu SMP Wed Apr 16 08:29:56 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux",
+  "cpus": "224",
+  "mem": "total        used        free      shared  buff/cache   available\nMem:           1.5Ti        98Gi       334Gi       7.6Gi       1.1Ti       1.4Ti\nSwap:          8.0Gi       163Mi       7.8Gi",
+  "cuda_visible_devices": "<unset>",
+  "nvidia_smi_list": "GPU 0: NVIDIA H100 NVL (UUID: GPU-12b7705c-b9db-28bf-50e3-4ebabef33168)",
+  "nvidia_smi_query": "NVIDIA H100 NVL, 95830 MiB, 570.133.20",
+  "torch_probe_error": "No module named 'torch'"
+}

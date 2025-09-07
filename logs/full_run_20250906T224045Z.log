@@ -1,0 +1,352 @@
++ 22:40:45 [full_run.sh:15] STEP 'Hardware report'
++ 22:40:45 [full_run.sh:13] echo
+
+++ 22:40:45 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:45 [full_run.sh:13] echo '==== [22:40:45] STEP: Hardware report'
+==== [22:40:45] STEP: Hardware report
++ 22:40:45 [full_run.sh:16] python3 scripts/hw_report.py
+logs/hw_report_20250906T224045Z.json
++ 22:40:45 [full_run.sh:18] STEP 'Auto-configure sweeps for this GPU'
++ 22:40:45 [full_run.sh:13] echo
+
+++ 22:40:45 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:45 [full_run.sh:13] echo '==== [22:40:45] STEP: Auto-configure sweeps for this GPU'
+==== [22:40:45] STEP: Auto-configure sweeps for this GPU
++ 22:40:45 [full_run.sh:19] python3 scripts/auto_configure.py
+Wrote configs/sweeps.auto.yaml with caps: [1073741824, 2147483648, 4294967296, 8589934592, 17179869184, 34359738368, 68719476736]
++ 22:40:45 [full_run.sh:21] STEP 'Create and activate venv; install deps'
++ 22:40:45 [full_run.sh:13] echo
+
+++ 22:40:45 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:45 [full_run.sh:13] echo '==== [22:40:45] STEP: Create and activate venv; install deps'
+==== [22:40:45] STEP: Create and activate venv; install deps
++ 22:40:45 [full_run.sh:22] bash scripts/setup_env.sh
+Using Python: Python 3.12.11
+Requirement already satisfied: pip in /root/kvuniv/lib/python3.12/site-packages (25.2)
+Collecting torch (from -r env/requirements.txt (line 1))
+  Using cached torch-2.8.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (30 kB)
+Collecting transformers==4.43.3 (from -r env/requirements.txt (line 2))
+  Using cached transformers-4.43.3-py3-none-any.whl.metadata (43 kB)
+Collecting accelerate (from -r env/requirements.txt (line 3))
+  Using cached accelerate-1.10.1-py3-none-any.whl.metadata (19 kB)
+Collecting datasets (from -r env/requirements.txt (line 4))
+  Using cached datasets-4.0.0-py3-none-any.whl.metadata (19 kB)
+Collecting sentencepiece (from -r env/requirements.txt (line 5))
+  Using cached sentencepiece-0.2.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Collecting triton (from -r env/requirements.txt (line 6))
+  Downloading triton-3.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.10.1.1-cp38-abi3-manylinux1_x86_64.whl.metadata (15 kB)
+Collecting einops (from -r env/requirements.txt (line 8))
+  Downloading einops-0.8.1-py3-none-any.whl.metadata (13 kB)
+Collecting numpy (from -r env/requirements.txt (line 9))
+  Downloading numpy-2.3.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting pandas (from -r env/requirements.txt (line 10))
+  Downloading pandas-2.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (91 kB)
+Collecting matplotlib (from -r env/requirements.txt (line 11))
+  Downloading matplotlib-3.10.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+Collecting seaborn (from -r env/requirements.txt (line 12))
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting pyyaml (from -r env/requirements.txt (line 13))
+  Downloading PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.1 kB)
+Collecting tqdm (from -r env/requirements.txt (line 14))
+  Downloading tqdm-4.67.1-py3-none-any.whl.metadata (57 kB)
+Collecting filelock (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading filelock-3.19.1-py3-none-any.whl.metadata (2.1 kB)
+Collecting huggingface-hub<1.0,>=0.23.2 (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading huggingface_hub-0.34.4-py3-none-any.whl.metadata (14 kB)
+Collecting packaging>=20.0 (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting regex!=2019.12.17 (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading regex-2025.9.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting requests (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting safetensors>=0.4.1 (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading safetensors-0.6.2-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+Collecting tokenizers<0.20,>=0.19 (from transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading tokenizers-0.19.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading fsspec-2025.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting typing-extensions>=3.7.4.3 (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading hf_xet-1.1.9-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.7 kB)
+Collecting setuptools (from torch->-r env/requirements.txt (line 1))
+  Using cached setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch->-r env/requirements.txt (line 1))
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx (from torch->-r env/requirements.txt (line 1))
+  Downloading networkx-3.5-py3-none-any.whl.metadata (6.3 kB)
+Collecting jinja2 (from torch->-r env/requirements.txt (line 1))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting nvidia-cuda-nvrtc-cu12==12.8.93 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cuda-runtime-cu12==12.8.90 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cuda-cupti-cu12==12.8.90 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cudnn-cu12==9.10.2.21 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cublas-cu12==12.8.4.1 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cufft-cu12==11.3.3.83 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-curand-cu12==10.3.9.90 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cusolver-cu12==11.7.3.90 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cusparse-cu12==12.5.8.93 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cusparselt-cu12==0.7.1 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl.metadata (7.0 kB)
+Collecting nvidia-nccl-cu12==2.27.3 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_nccl_cu12-2.27.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.0 kB)
+Collecting nvidia-nvtx-cu12==12.8.90 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvjitlink-cu12==12.8.93 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cufile-cu12==1.13.1.3 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting psutil (from accelerate->-r env/requirements.txt (line 3))
+  Downloading psutil-7.0.0-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (22 kB)
+Collecting pyarrow>=15.0.0 (from datasets->-r env/requirements.txt (line 4))
+  Downloading pyarrow-21.0.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting dill<0.3.9,>=0.3.0 (from datasets->-r env/requirements.txt (line 4))
+  Downloading dill-0.3.8-py3-none-any.whl.metadata (10 kB)
+Collecting xxhash (from datasets->-r env/requirements.txt (line 4))
+  Downloading xxhash-3.5.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (12 kB)
+Collecting multiprocess<0.70.17 (from datasets->-r env/requirements.txt (line 4))
+  Downloading multiprocess-0.70.16-py312-none-any.whl.metadata (7.2 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2))
+  Downloading fsspec-2025.3.0-py3-none-any.whl.metadata (11 kB)
+Collecting aiohttp!=4.0.0a0,!=4.0.0a1 (from fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4))
+  Downloading aiohttp-3.12.15-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.7 kB)
+Collecting cachetools (from vllm->-r env/requirements.txt (line 7))
+  Downloading cachetools-6.2.0-py3-none-any.whl.metadata (5.4 kB)
+Collecting blake3 (from vllm->-r env/requirements.txt (line 7))
+  Downloading blake3-1.0.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting py-cpuinfo (from vllm->-r env/requirements.txt (line 7))
+  Downloading py_cpuinfo-9.0.0-py3-none-any.whl.metadata (794 bytes)
+INFO: pip is looking at multiple versions of vllm to determine which version is compatible with other requirements. This could take a while.
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.10.1-cp38-abi3-manylinux1_x86_64.whl.metadata (15 kB)
+  Downloading vllm-0.10.0-cp38-abi3-manylinux1_x86_64.whl.metadata (14 kB)
+  Downloading vllm-0.9.2-cp38-abi3-manylinux1_x86_64.whl.metadata (15 kB)
+  Downloading vllm-0.9.1-cp38-abi3-manylinux1_x86_64.whl.metadata (15 kB)
+  Downloading vllm-0.9.0.1-cp38-abi3-manylinux1_x86_64.whl.metadata (15 kB)
+  Downloading vllm-0.9.0-cp38-abi3-manylinux1_x86_64.whl.metadata (15 kB)
+  Downloading vllm-0.8.5.post1-cp38-abi3-manylinux1_x86_64.whl.metadata (14 kB)
+INFO: pip is still looking at multiple versions of vllm to determine which version is compatible with other requirements. This could take a while.
+  Downloading vllm-0.8.5-cp38-abi3-manylinux1_x86_64.whl.metadata (14 kB)
+  Downloading vllm-0.8.4-cp38-abi3-manylinux1_x86_64.whl.metadata (27 kB)
+  Downloading vllm-0.8.3-cp38-abi3-manylinux1_x86_64.whl.metadata (27 kB)
+  Downloading vllm-0.8.2-cp38-abi3-manylinux1_x86_64.whl.metadata (27 kB)
+Collecting numpy (from -r env/requirements.txt (line 9))
+  Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.8.1-cp38-abi3-manylinux1_x86_64.whl.metadata (26 kB)
+INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+  Downloading vllm-0.8.0-cp38-abi3-manylinux1_x86_64.whl.metadata (26 kB)
+  Downloading vllm-0.7.3-cp38-abi3-manylinux1_x86_64.whl.metadata (25 kB)
+Collecting numba==0.60.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading numba-0.60.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.7.2-cp38-abi3-manylinux1_x86_64.whl.metadata (12 kB)
+  Downloading vllm-0.7.1-cp38-abi3-manylinux1_x86_64.whl.metadata (12 kB)
+  Downloading vllm-0.7.0-cp38-abi3-manylinux1_x86_64.whl.metadata (12 kB)
+  Downloading vllm-0.6.6.post1-cp38-abi3-manylinux1_x86_64.whl.metadata (11 kB)
+  Downloading vllm-0.6.6-cp38-abi3-manylinux1_x86_64.whl.metadata (11 kB)
+  Downloading vllm-0.6.5-cp38-abi3-manylinux1_x86_64.whl.metadata (11 kB)
+  Downloading vllm-0.6.4.post1-cp38-abi3-manylinux1_x86_64.whl.metadata (10 kB)
+  Downloading vllm-0.6.4-cp38-abi3-manylinux1_x86_64.whl.metadata (10 kB)
+  Downloading vllm-0.6.3.post1-cp38-abi3-manylinux1_x86_64.whl.metadata (10 kB)
+  Downloading vllm-0.6.3-cp38-abi3-manylinux1_x86_64.whl.metadata (10 kB)
+  Downloading vllm-0.6.2-cp38-abi3-manylinux1_x86_64.whl.metadata (2.4 kB)
+  Downloading vllm-0.6.1.post2-cp38-abi3-manylinux1_x86_64.whl.metadata (2.4 kB)
+Collecting protobuf (from vllm->-r env/requirements.txt (line 7))
+  Downloading protobuf-6.32.0-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+Collecting openai>=1.40.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading openai-1.106.1-py3-none-any.whl.metadata (29 kB)
+Collecting uvicorn[standard] (from vllm->-r env/requirements.txt (line 7))
+  Downloading uvicorn-0.35.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting pydantic>=2.9 (from vllm->-r env/requirements.txt (line 7))
+  Downloading pydantic-2.11.7-py3-none-any.whl.metadata (67 kB)
+Collecting pillow (from vllm->-r env/requirements.txt (line 7))
+  Downloading pillow-11.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.0 kB)
+Collecting prometheus-client>=0.18.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading prometheus_client-0.22.1-py3-none-any.whl.metadata (1.9 kB)
+Collecting prometheus-fastapi-instrumentator>=7.0.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading prometheus_fastapi_instrumentator-7.1.0-py3-none-any.whl.metadata (13 kB)
+Collecting tiktoken>=0.6.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading tiktoken-0.11.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+Collecting lm-format-enforcer==0.10.6 (from vllm->-r env/requirements.txt (line 7))
+  Downloading lm_format_enforcer-0.10.6-py3-none-any.whl.metadata (16 kB)
+Collecting outlines<0.1,>=0.0.43 (from vllm->-r env/requirements.txt (line 7))
+  Downloading outlines-0.0.46-py3-none-any.whl.metadata (15 kB)
+Collecting partial-json-parser (from vllm->-r env/requirements.txt (line 7))
+  Downloading partial_json_parser-0.2.1.1.post6-py3-none-any.whl.metadata (6.1 kB)
+Collecting pyzmq (from vllm->-r env/requirements.txt (line 7))
+  Downloading pyzmq-27.0.2-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (6.0 kB)
+Collecting msgspec (from vllm->-r env/requirements.txt (line 7))
+  Downloading msgspec-0.19.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.9 kB)
+Collecting gguf==0.9.1 (from vllm->-r env/requirements.txt (line 7))
+  Downloading gguf-0.9.1-py3-none-any.whl.metadata (3.3 kB)
+Collecting importlib-metadata (from vllm->-r env/requirements.txt (line 7))
+  Downloading importlib_metadata-8.7.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting mistral-common>=1.4.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading mistral_common-1.8.4-py3-none-any.whl.metadata (5.1 kB)
+Collecting ray>=2.9 (from vllm->-r env/requirements.txt (line 7))
+  Downloading ray-2.49.1-cp312-cp312-manylinux2014_x86_64.whl.metadata (21 kB)
+Collecting nvidia-ml-py (from vllm->-r env/requirements.txt (line 7))
+  Downloading nvidia_ml_py-13.580.65-py3-none-any.whl.metadata (9.6 kB)
+Collecting torch (from -r env/requirements.txt (line 1))
+  Downloading torch-2.4.0-cp312-cp312-manylinux1_x86_64.whl.metadata (26 kB)
+Collecting torchvision==0.19 (from vllm->-r env/requirements.txt (line 7))
+  Downloading torchvision-0.19.0-cp312-cp312-manylinux1_x86_64.whl.metadata (6.0 kB)
+Collecting xformers==0.0.27.post2 (from vllm->-r env/requirements.txt (line 7))
+  Downloading xformers-0.0.27.post2-cp312-cp312-manylinux2014_x86_64.whl.metadata (1.0 kB)
+Collecting vllm-flash-attn==2.6.1 (from vllm->-r env/requirements.txt (line 7))
+  Downloading vllm_flash_attn-2.6.1-cp312-cp312-manylinux1_x86_64.whl.metadata (476 bytes)
+Collecting six>=1.16.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting fastapi>=0.114.1 (from vllm->-r env/requirements.txt (line 7))
+  Downloading fastapi-0.116.1-py3-none-any.whl.metadata (28 kB)
+Collecting nvidia-cuda-nvrtc-cu12==12.1.105 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cuda_nvrtc_cu12-12.1.105-py3-none-manylinux1_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cuda-runtime-cu12==12.1.105 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cuda_runtime_cu12-12.1.105-py3-none-manylinux1_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cuda-cupti-cu12==12.1.105 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cuda_cupti_cu12-12.1.105-py3-none-manylinux1_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-cudnn-cu12==9.1.0.70 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-cublas-cu12 (from nvidia-cudnn-cu12==9.10.2.21->torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cublas_cu12-12.1.3.1-py3-none-manylinux1_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cufft-cu12==11.0.2.54 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cufft_cu12-11.0.2.54-py3-none-manylinux1_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-curand-cu12==10.3.2.106 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_curand_cu12-10.3.2.106-py3-none-manylinux1_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cusolver-cu12==11.4.5.107 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cusolver_cu12-11.4.5.107-py3-none-manylinux1_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-cusparse-cu12 (from nvidia-cusolver-cu12==11.7.3.90->torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_cusparse_cu12-12.1.0.106-py3-none-manylinux1_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-nccl-cu12==2.20.5 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_nccl_cu12-2.20.5-py3-none-manylinux2014_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvtx-cu12==12.1.105 (from torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_nvtx_cu12-12.1.105-py3-none-manylinux1_x86_64.whl.metadata (1.7 kB)
+Collecting triton (from -r env/requirements.txt (line 6))
+  Downloading triton-3.0.0-1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.3 kB)
+Collecting interegular>=0.3.2 (from lm-format-enforcer==0.10.6->vllm->-r env/requirements.txt (line 7))
+  Downloading interegular-0.3.3-py37-none-any.whl.metadata (3.0 kB)
+Collecting nvidia-nvjitlink-cu12 (from nvidia-cusolver-cu12==11.4.5.107->torch->-r env/requirements.txt (line 1))
+  Downloading nvidia_nvjitlink_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+Collecting lark (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading lark-1.2.2-py3-none-any.whl.metadata (1.8 kB)
+Collecting nest-asyncio (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading nest_asyncio-1.6.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting cloudpickle (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading cloudpickle-3.1.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting diskcache (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading diskcache-5.6.3-py3-none-any.whl.metadata (20 kB)
+Collecting numba (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading numba-0.61.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.8 kB)
+Collecting referencing (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading referencing-0.36.2-py3-none-any.whl.metadata (2.8 kB)
+Collecting jsonschema (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting pycountry (from outlines<0.1,>=0.0.43->vllm->-r env/requirements.txt (line 7))
+  Downloading pycountry-24.6.1-py3-none-any.whl.metadata (12 kB)
+INFO: pip is looking at multiple versions of outlines to determine which version is compatible with other requirements. This could take a while.
+Collecting outlines<0.1,>=0.0.43 (from vllm->-r env/requirements.txt (line 7))
+  Downloading outlines-0.0.45-py3-none-any.whl.metadata (15 kB)
+  Downloading outlines-0.0.44-py3-none-any.whl.metadata (14 kB)
+  Downloading outlines-0.0.43-py3-none-any.whl.metadata (14 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.6.1.post1-cp38-abi3-manylinux1_x86_64.whl.metadata (2.3 kB)
+INFO: pip is still looking at multiple versions of outlines to determine which version is compatible with other requirements. This could take a while.
+  Downloading vllm-0.6.1-cp38-abi3-manylinux1_x86_64.whl.metadata (2.3 kB)
+  Downloading vllm-0.6.0-cp38-abi3-manylinux1_x86_64.whl.metadata (2.2 kB)
+INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+  Downloading vllm-0.5.5-cp38-abi3-manylinux1_x86_64.whl.metadata (2.0 kB)
+Collecting librosa (from vllm->-r env/requirements.txt (line 7))
+  Downloading librosa-0.11.0-py3-none-any.whl.metadata (8.7 kB)
+Collecting soundfile (from vllm->-r env/requirements.txt (line 7))
+  Downloading soundfile-0.13.1-py2.py3-none-manylinux_2_28_x86_64.whl.metadata (16 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.5.4-cp38-abi3-manylinux1_x86_64.whl.metadata (1.8 kB)
+Collecting cmake>=3.21 (from vllm->-r env/requirements.txt (line 7))
+  Downloading cmake-4.1.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.5 kB)
+Collecting ninja (from vllm->-r env/requirements.txt (line 7))
+  Downloading ninja-1.13.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.1 kB)
+Collecting lm-format-enforcer==0.10.3 (from vllm->-r env/requirements.txt (line 7))
+  Downloading lm_format_enforcer-0.10.3-py3-none-any.whl.metadata (16 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.5.3.post1-cp38-abi3-manylinux1_x86_64.whl.metadata (1.8 kB)
+Collecting torch (from -r env/requirements.txt (line 1))
+  Downloading torch-2.3.1-cp312-cp312-manylinux1_x86_64.whl.metadata (26 kB)
+Collecting torchvision==0.18.1 (from vllm->-r env/requirements.txt (line 7))
+  Downloading torchvision-0.18.1-cp312-cp312-manylinux1_x86_64.whl.metadata (6.6 kB)
+Collecting xformers==0.0.27 (from vllm->-r env/requirements.txt (line 7))
+  Downloading xformers-0.0.27-cp312-cp312-manylinux2014_x86_64.whl.metadata (1.0 kB)
+Collecting vllm (from -r env/requirements.txt (line 7))
+  Downloading vllm-0.5.3-cp38-abi3-manylinux1_x86_64.whl.metadata (1.8 kB)
+  Downloading vllm-0.5.2-cp38-abi3-manylinux1_x86_64.whl.metadata (1.8 kB)
+  Downloading vllm-0.5.1.tar.gz (790 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 790.6/790.6 kB 70.4 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: still running...
+  Installing build dependencies: still running...
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting lm-format-enforcer==0.10.1 (from vllm->-r env/requirements.txt (line 7))
+  Downloading lm_format_enforcer-0.10.1-py3-none-any.whl.metadata (16 kB)
+Collecting outlines>=0.0.43 (from vllm->-r env/requirements.txt (line 7))
+  Downloading outlines-1.2.4-py3-none-any.whl.metadata (28 kB)
+Collecting torch (from -r env/requirements.txt (line 1))
+  Using cached torch-2.3.0-cp312-cp312-manylinux1_x86_64.whl.metadata (26 kB)
+Collecting torchvision==0.18.0 (from vllm->-r env/requirements.txt (line 7))
+  Downloading torchvision-0.18.0-cp312-cp312-manylinux1_x86_64.whl.metadata (6.6 kB)
+Collecting xformers==0.0.26.post1 (from vllm->-r env/requirements.txt (line 7))
+  Downloading xformers-0.0.26.post1.tar.gz (4.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 9.7 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [20 lines of output]
+      Traceback (most recent call last):
+        File "/root/kvuniv/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+        File "/root/kvuniv/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/root/kvuniv/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-grziinmg/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 331, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-grziinmg/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "/tmp/pip-build-env-grziinmg/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 512, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File "/tmp/pip-build-env-grziinmg/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())
+        File "<string>", line 23, in <module>
+      ModuleNotFoundError: No module named 'torch'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.

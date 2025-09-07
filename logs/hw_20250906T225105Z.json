@@ -1,0 +1,10 @@
+{
+  "driver": "570.133.20",
+  "gpus": [
+    {
+      "index": 0,
+      "name": "NVIDIA H100 NVL",
+      "memory_mib": 95830
+    }
+  ]
+}

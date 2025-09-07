@@ -1,0 +1,324 @@
++ 22:58:19 [full_run.sh:15] STEP 'Hardware report'
++ 22:58:19 [full_run.sh:13] echo
+
+++ 22:58:19 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:19 [full_run.sh:13] echo '==== [22:58:19] STEP: Hardware report'
+==== [22:58:19] STEP: Hardware report
++ 22:58:19 [full_run.sh:16] python3 scripts/hw_report.py
+logs/hw_report_20250906T225819Z.json
++ 22:58:19 [full_run.sh:18] STEP 'Auto-configure sweeps for this GPU'
++ 22:58:19 [full_run.sh:13] echo
+
+++ 22:58:19 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:19 [full_run.sh:13] echo '==== [22:58:19] STEP: Auto-configure sweeps for this GPU'
+==== [22:58:19] STEP: Auto-configure sweeps for this GPU
++ 22:58:19 [full_run.sh:19] python3 scripts/auto_configure.py
+Wrote configs/sweeps.auto.yaml with caps: [1073741824, 2147483648, 4294967296, 8589934592, 17179869184, 34359738368, 68719476736]
++ 22:58:19 [full_run.sh:21] STEP 'Create and activate venv; install deps'
++ 22:58:19 [full_run.sh:13] echo
+
+++ 22:58:19 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:19 [full_run.sh:13] echo '==== [22:58:19] STEP: Create and activate venv; install deps'
+==== [22:58:19] STEP: Create and activate venv; install deps
++ 22:58:19 [full_run.sh:22] bash scripts/setup_env.sh
+Using Python: Python 3.12.11
+Requirement already satisfied: pip in /root/kvuniv/lib/python3.12/site-packages (25.2)
+Requirement already satisfied: torch in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 1)) (2.8.0)
+Requirement already satisfied: transformers==4.43.3 in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 2)) (4.43.3)
+Requirement already satisfied: accelerate in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 3)) (1.10.1)
+Requirement already satisfied: datasets in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 4)) (4.0.0)
+Requirement already satisfied: sentencepiece in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 5)) (0.2.1)
+Requirement already satisfied: triton in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 6)) (3.4.0)
+Requirement already satisfied: einops in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 7)) (0.8.1)
+Requirement already satisfied: numpy in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 8)) (2.3.2)
+Requirement already satisfied: pandas in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 9)) (2.3.2)
+Requirement already satisfied: matplotlib in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 10)) (3.10.6)
+Requirement already satisfied: seaborn in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 11)) (0.13.2)
+Requirement already satisfied: pyyaml in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 12)) (6.0.2)
+Requirement already satisfied: tqdm in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 13)) (4.67.1)
+Requirement already satisfied: filelock in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (3.19.1)
+Requirement already satisfied: huggingface-hub<1.0,>=0.23.2 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (0.34.4)
+Requirement already satisfied: packaging>=20.0 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (25.0)
+Requirement already satisfied: regex!=2019.12.17 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (2025.9.1)
+Requirement already satisfied: requests in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (2.32.5)
+Requirement already satisfied: safetensors>=0.4.1 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (0.6.2)
+Requirement already satisfied: tokenizers<0.20,>=0.19 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (0.19.1)
+Requirement already satisfied: fsspec>=2023.5.0 in /root/kvuniv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2)) (2025.3.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /root/kvuniv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2)) (4.15.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in /root/kvuniv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2)) (1.1.9)
+Requirement already satisfied: setuptools in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (80.9.0)
+Requirement already satisfied: sympy>=1.13.3 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (1.14.0)
+Requirement already satisfied: networkx in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (3.5)
+Requirement already satisfied: jinja2 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.93)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (9.10.2.21)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (11.3.3.83)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (11.7.3.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.5.8.93)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (2.27.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.93)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (1.13.1.3)
+Requirement already satisfied: psutil in /root/kvuniv/lib/python3.12/site-packages (from accelerate->-r env/requirements.txt (line 3)) (7.0.0)
+Requirement already satisfied: pyarrow>=15.0.0 in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (21.0.0)
+Requirement already satisfied: dill<0.3.9,>=0.3.0 in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (0.3.8)
+Requirement already satisfied: xxhash in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (3.5.0)
+Requirement already satisfied: multiprocess<0.70.17 in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (0.70.16)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /root/kvuniv/lib/python3.12/site-packages (from fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (3.12.15)
+Requirement already satisfied: python-dateutil>=2.8.2 in /root/kvuniv/lib/python3.12/site-packages (from pandas->-r env/requirements.txt (line 9)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /root/kvuniv/lib/python3.12/site-packages (from pandas->-r env/requirements.txt (line 9)) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /root/kvuniv/lib/python3.12/site-packages (from pandas->-r env/requirements.txt (line 9)) (2025.2)
+Requirement already satisfied: contourpy>=1.0.1 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (4.59.2)
+Requirement already satisfied: kiwisolver>=1.3.1 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (1.4.9)
+Requirement already satisfied: pillow>=8 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (11.3.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (3.2.3)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (25.3.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (1.7.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (6.6.4)
+Requirement already satisfied: propcache>=0.2.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (0.3.2)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (1.20.1)
+Requirement already satisfied: idna>=2.0 in /root/kvuniv/lib/python3.12/site-packages (from yarl<2.0,>=1.17.0->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (3.10)
+Requirement already satisfied: six>=1.5 in /root/kvuniv/lib/python3.12/site-packages (from python-dateutil>=2.8.2->pandas->-r env/requirements.txt (line 9)) (1.17.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in /root/kvuniv/lib/python3.12/site-packages (from requests->transformers==4.43.3->-r env/requirements.txt (line 2)) (3.4.3)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /root/kvuniv/lib/python3.12/site-packages (from requests->transformers==4.43.3->-r env/requirements.txt (line 2)) (2.5.0)
+Requirement already satisfied: certifi>=2017.4.17 in /root/kvuniv/lib/python3.12/site-packages (from requests->transformers==4.43.3->-r env/requirements.txt (line 2)) (2025.8.3)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /root/kvuniv/lib/python3.12/site-packages (from sympy>=1.13.3->torch->-r env/requirements.txt (line 1)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /root/kvuniv/lib/python3.12/site-packages (from jinja2->torch->-r env/requirements.txt (line 1)) (3.0.2)
+CUDA: 12.8 PyTorch: 2.8.0+cu128
+CUDA available: True
+Device: NVIDIA H100 NVL
+BF16 supported: True
++ 22:58:23 [full_run.sh:23] source /root/kvuniv/bin/activate
+++ 22:58:23 [activate:37] deactivate nondestructive
+++ 22:58:23 [activate:6] '[' -n '' ']'
+++ 22:58:23 [activate:11] '[' -n '' ']'
+++ 22:58:23 [activate:20] hash -r
+++ 22:58:23 [activate:22] '[' -n '' ']'
+++ 22:58:23 [activate:28] unset VIRTUAL_ENV
+++ 22:58:23 [activate:29] unset VIRTUAL_ENV_PROMPT
+++ 22:58:23 [activate:30] '[' '!' nondestructive = nondestructive ']'
+++ 22:58:23 [activate:40] case "$(uname)" in
++++ 22:58:23 [activate:40] uname
+++ 22:58:23 [activate:49] export VIRTUAL_ENV=/root/kvuniv
+++ 22:58:23 [activate:49] VIRTUAL_ENV=/root/kvuniv
+++ 22:58:23 [activate:53] _OLD_VIRTUAL_PATH=/tmp/.tmpLkXR4Z:/opt/nvm/versions/node/v22.17.0/lib/node_modules/@openai/codex/node_modules/@vscode/ripgrep/bin:/venv/main/bin:/opt/miniforge3/condabin:/opt/nvm/versions/node/v22.17.0/bin:/opt/instance-tools/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ 22:58:23 [activate:54] PATH=/root/kvuniv/bin:/tmp/.tmpLkXR4Z:/opt/nvm/versions/node/v22.17.0/lib/node_modules/@openai/codex/node_modules/@vscode/ripgrep/bin:/venv/main/bin:/opt/miniforge3/condabin:/opt/nvm/versions/node/v22.17.0/bin:/opt/instance-tools/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ 22:58:23 [activate:55] export PATH
+++ 22:58:23 [activate:57] VIRTUAL_ENV_PROMPT='(kvuniv) '
+++ 22:58:23 [activate:58] export VIRTUAL_ENV_PROMPT
+++ 22:58:23 [activate:63] '[' -n '' ']'
+++ 22:58:23 [activate:68] '[' -z '' ']'
+++ 22:58:23 [activate:69] _OLD_VIRTUAL_PS1=
+++ 22:58:23 [activate:70] PS1='((kvuniv) ) '
+++ 22:58:23 [activate:71] export PS1
+++ 22:58:23 [activate:76] hash -r
++ 22:58:23 [full_run.sh:25] export HF_HOME=/workspace/.cache/huggingface
++ 22:58:23 [full_run.sh:25] HF_HOME=/workspace/.cache/huggingface
++ 22:58:23 [full_run.sh:26] export HUGGINGFACE_HUB_CACHE=/workspace/.cache/huggingface/hub
++ 22:58:23 [full_run.sh:26] HUGGINGFACE_HUB_CACHE=/workspace/.cache/huggingface/hub
++ 22:58:23 [full_run.sh:27] export TRANSFORMERS_CACHE=/workspace/.cache/huggingface/transformers
++ 22:58:23 [full_run.sh:27] TRANSFORMERS_CACHE=/workspace/.cache/huggingface/transformers
++ 22:58:23 [full_run.sh:28] export CUDA_DEVICE_MAX_CONNECTIONS=1
++ 22:58:23 [full_run.sh:28] CUDA_DEVICE_MAX_CONNECTIONS=1
++ 22:58:23 [full_run.sh:29] export PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128,expandable_segments:True
++ 22:58:23 [full_run.sh:29] PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128,expandable_segments:True
++ 22:58:23 [full_run.sh:30] export PYTHONPATH=/workspace:
++ 22:58:23 [full_run.sh:30] PYTHONPATH=/workspace:
++ 22:58:23 [full_run.sh:31] mkdir -p /workspace/.cache/huggingface/hub /workspace/.cache/huggingface/transformers
++ 22:58:23 [full_run.sh:33] STEP 'Post-env test: verify critical Python packages and BF16'
++ 22:58:23 [full_run.sh:13] echo
+
+++ 22:58:23 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:23 [full_run.sh:13] echo '==== [22:58:23] STEP: Post-env test: verify critical Python packages and BF16'
+==== [22:58:23] STEP: Post-env test: verify critical Python packages and BF16
++ 22:58:23 [full_run.sh:34] python -
+Python 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:45:31) [GCC 13.3.0]
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Transformers 4.43.3
+Torch 2.8.0+cu128 CUDA 12.8 CUDA avail True
+Device 0: NVIDIA H100 NVL
+BF16 supported: True
++ 22:58:25 [full_run.sh:48] STEP 'Resolve model IDs from configs/models.yaml'
++ 22:58:25 [full_run.sh:13] echo
+
+++ 22:58:25 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:25 [full_run.sh:13] echo '==== [22:58:25] STEP: Resolve model IDs from configs/models.yaml'
+==== [22:58:25] STEP: Resolve model IDs from configs/models.yaml
+++ 22:58:25 [full_run.sh:52] python -
++ 22:58:25 [full_run.sh:52] LLAMA_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0
++ 22:58:25 [full_run.sh:53] export LLAMA_MODEL
+++ 22:58:25 [full_run.sh:57] python -
++ 22:58:25 [full_run.sh:57] QWEN_MODEL=Qwen/Qwen2.5-7B
++ 22:58:25 [full_run.sh:58] export QWEN_MODEL
++ 22:58:25 [full_run.sh:59] echo 'Using LLAMA_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0'
+Using LLAMA_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0
++ 22:58:25 [full_run.sh:60] echo 'Using QWEN_MODEL=Qwen/Qwen2.5-7B'
+Using QWEN_MODEL=Qwen/Qwen2.5-7B
++ 22:58:25 [full_run.sh:62] STEP 'Pull base models to cache'
++ 22:58:25 [full_run.sh:13] echo
+
+++ 22:58:25 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:25 [full_run.sh:13] echo '==== [22:58:25] STEP: Pull base models to cache'
+==== [22:58:25] STEP: Pull base models to cache
++ 22:58:25 [full_run.sh:63] python scripts/pull_models.py
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Pulling TinyLlama/TinyLlama-1.1B-Chat-v1.0
+OK: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+Pulling Qwen/Qwen2.5-7B
+Downloading shards:   0%|          | 0/4 [00:00<?, ?it/s]Downloading shards: 100%|██████████| 4/4 [00:00<00:00, 14601.58it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.44s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.47s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.45s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.38s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.41s/it]
+OK: Qwen/Qwen2.5-7B
+Done.
++ 22:58:39 [full_run.sh:65] STEP 'Post-pull test: quick load with trust_remote_code'
++ 22:58:39 [full_run.sh:13] echo
+
+++ 22:58:39 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:39 [full_run.sh:13] echo '==== [22:58:39] STEP: Post-pull test: quick load with trust_remote_code'
+==== [22:58:39] STEP: Post-pull test: quick load with trust_remote_code
++ 22:58:39 [full_run.sh:66] python -
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Tokenizers OK
++ 22:58:42 [full_run.sh:76] STEP 'Sanity: Llama Needle (auto ctx <= model limit)'
++ 22:58:42 [full_run.sh:13] echo
+
+++ 22:58:42 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:42 [full_run.sh:13] echo '==== [22:58:42] STEP: Sanity: Llama Needle (auto ctx <= model limit)'
+==== [22:58:42] STEP: Sanity: Llama Needle (auto ctx <= model limit)
+++ 22:58:42 [full_run.sh:84] python -
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
++ 22:58:43 [full_run.sh:84] LLAMA_CTX=2048
++ 22:58:44 [full_run.sh:85] python scripts/eval_longcontext.py --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --arch llama --ctx 2048 --out results/runs/needle_llama.jsonl
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (2088 > 2048). Running this sequence through the model will result in indexing errors
+This is a friendly reminder - the current text generation call will exceed the model's predefined maximum length (2048). Depending on the model, you may observe exceptions, performance degradation, or nothing at all.
+{'hit': 0, 'output': 'l,l,l,l,', 'model': 'TinyLlama/TinyLlama-1.1B-Chat-v1.0', 'ctx': 2048, 'dtype': 'bfloat16', 'elapsed_s': 2.760838270187378}
++ 22:58:48 [full_run.sh:87] STEP 'Check Llama sanity output'
++ 22:58:48 [full_run.sh:13] echo
+
+++ 22:58:48 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:48 [full_run.sh:13] echo '==== [22:58:48] STEP: Check Llama sanity output'
+==== [22:58:48] STEP: Check Llama sanity output
++ 22:58:48 [full_run.sh:88] python -
+Llama sanity last row: {'hit': 0, 'output': 'l,l,l,l,', 'model': 'TinyLlama/TinyLlama-1.1B-Chat-v1.0', 'ctx': 2048, 'dtype': 'bfloat16', 'elapsed_s': 2.760838270187378}
++ 22:58:48 [full_run.sh:96] STEP 'Sanity: Qwen Needle (<= 64k or model limit)'
++ 22:58:48 [full_run.sh:13] echo
+
+++ 22:58:48 [full_run.sh:13] date -u +%H:%M:%S
++ 22:58:48 [full_run.sh:13] echo '==== [22:58:48] STEP: Sanity: Qwen Needle (<= 64k or model limit)'
+==== [22:58:48] STEP: Sanity: Qwen Needle (<= 64k or model limit)
+++ 22:58:48 [full_run.sh:105] python -
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
++ 22:58:50 [full_run.sh:105] QWEN_CTX=32768
++ 22:58:50 [full_run.sh:106] python scripts/eval_longcontext.py --model Qwen/Qwen2.5-7B --arch qwen --ctx 32768 --out results/runs/needle_qwen.jsonl
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Downloading shards:   0%|          | 0/4 [00:00<?, ?it/s]Downloading shards: 100%|██████████| 4/4 [00:00<00:00, 14425.81it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.58it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.64it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.61it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.64it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.63it/s]
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Qwen2Model is using Qwen2SdpaAttention, but `torch.nn.functional.scaled_dot_product_attention` does not support `output_attentions=True`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+{'hit': 0, 'output': ' lorem ipsum dolor ipsum dolor lorem lorem lorem', 'model': 'Qwen/Qwen2.5-7B', 'ctx': 32768, 'dtype': 'bfloat16', 'elapsed_s': 31.532191038131714}
++ 22:59:24 [full_run.sh:108] STEP 'Check Qwen sanity output'
++ 22:59:24 [full_run.sh:13] echo
+
+++ 22:59:24 [full_run.sh:13] date -u +%H:%M:%S
++ 22:59:24 [full_run.sh:13] echo '==== [22:59:24] STEP: Check Qwen sanity output'
+==== [22:59:24] STEP: Check Qwen sanity output
++ 22:59:24 [full_run.sh:109] python -
+Qwen sanity last row: {'hit': 0, 'output': ' lorem ipsum dolor ipsum dolor lorem lorem lorem', 'model': 'Qwen/Qwen2.5-7B', 'ctx': 32768, 'dtype': 'bfloat16', 'elapsed_s': 31.532191038131714}
++ 22:59:24 [full_run.sh:117] STEP 'Run sweeps (auto-configured caps)'
++ 22:59:24 [full_run.sh:13] echo
+
+++ 22:59:24 [full_run.sh:13] date -u +%H:%M:%S
++ 22:59:24 [full_run.sh:13] echo '==== [22:59:24] STEP: Run sweeps (auto-configured caps)'
+==== [22:59:24] STEP: Run sweeps (auto-configured caps)
++ 22:59:24 [full_run.sh:118] python scripts/run_sweep.py --arch llama --sweeps configs/sweeps.auto.yaml --out results/runs/sweep.jsonl
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+This is a friendly reminder - the current text generation call will exceed the model's predefined maximum length (2048). Depending on the model, you may observe exceptions, performance degradation, or nothing at all.
++ 22:59:32 [full_run.sh:119] python scripts/run_sweep.py --arch qwen --sweeps configs/sweeps.auto.yaml --out results/runs/sweep.jsonl
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Downloading shards:   0%|          | 0/4 [00:00<?, ?it/s]Downloading shards: 100%|██████████| 4/4 [00:00<00:00, 15679.64it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.42it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.47it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.42it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.45it/s]
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Qwen2Model is using Qwen2SdpaAttention, but `torch.nn.functional.scaled_dot_product_attention` does not support `output_attentions=True`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+Traceback (most recent call last):
+  File "/workspace/scripts/run_sweep.py", line 57, in <module>
+    main()
+  File "/workspace/scripts/run_sweep.py", line 45, in main
+    out = model.generate(**inputs, max_new_tokens=8, do_sample=False)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/generation/utils.py", line 1989, in generate
+    result = self._sample(
+             ^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/generation/utils.py", line 2932, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 1054, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 856, in forward
+    layer_outputs = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 596, in forward
+    hidden_states, self_attn_weights, present_key_value = self.self_attn(
+                                                          ^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/patchers/qwen_patch.py", line 16, in wrapped_forward
+    out = orig_forward(self, *args, **kwargs_mod)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 472, in forward
+    return super().forward(
+           ^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 267, in forward
+    attn_weights = torch.matmul(query_states, key_states.transpose(2, 3)) / math.sqrt(self.head_dim)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 55.87 GiB. GPU 0 has a total capacity of 93.10 GiB of which 19.22 GiB is free. Process 1474380 has 73.87 GiB memory in use. Of the allocated memory 73.09 GiB is allocated by PyTorch, and 117.59 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

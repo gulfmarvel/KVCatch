@@ -1,0 +1,23 @@
+name: kvuniversal
+channels: [pytorch, nvidia, conda-forge, defaults]
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch=2.3
+  - pytorch-cuda=12.4
+  - cudnn
+  - pip:
+      - transformers==4.43.3
+      - accelerate
+      - datasets
+      - evaluate
+      - rouge-score
+      - sentencepiece
+      - triton
+      - einops
+      - numpy
+      - pandas
+      - matplotlib
+      - seaborn
+      - pyyaml
+      - tqdm

@@ -1,0 +1,255 @@
++ 22:47:20 [full_run.sh:15] STEP 'Hardware report'
++ 22:47:20 [full_run.sh:13] echo
+
+++ 22:47:20 [full_run.sh:13] date -u +%H:%M:%S
++ 22:47:20 [full_run.sh:13] echo '==== [22:47:20] STEP: Hardware report'
+==== [22:47:20] STEP: Hardware report
++ 22:47:20 [full_run.sh:16] python3 scripts/hw_report.py
+logs/hw_report_20250906T224720Z.json
++ 22:47:20 [full_run.sh:18] STEP 'Auto-configure sweeps for this GPU'
++ 22:47:20 [full_run.sh:13] echo
+
+++ 22:47:20 [full_run.sh:13] date -u +%H:%M:%S
++ 22:47:20 [full_run.sh:13] echo '==== [22:47:20] STEP: Auto-configure sweeps for this GPU'
+==== [22:47:20] STEP: Auto-configure sweeps for this GPU
++ 22:47:20 [full_run.sh:19] python3 scripts/auto_configure.py
+Wrote configs/sweeps.auto.yaml with caps: [1073741824, 2147483648, 4294967296, 8589934592, 17179869184, 34359738368, 68719476736]
++ 22:47:20 [full_run.sh:21] STEP 'Create and activate venv; install deps'
++ 22:47:20 [full_run.sh:13] echo
+
+++ 22:47:20 [full_run.sh:13] date -u +%H:%M:%S
++ 22:47:20 [full_run.sh:13] echo '==== [22:47:20] STEP: Create and activate venv; install deps'
+==== [22:47:20] STEP: Create and activate venv; install deps
++ 22:47:20 [full_run.sh:22] bash scripts/setup_env.sh
+Using Python: Python 3.12.11
+Requirement already satisfied: pip in /root/kvuniv/lib/python3.12/site-packages (25.2)
+Requirement already satisfied: torch in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 1)) (2.8.0)
+Requirement already satisfied: transformers==4.43.3 in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 2)) (4.43.3)
+Requirement already satisfied: accelerate in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 3)) (1.10.1)
+Requirement already satisfied: datasets in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 4)) (4.0.0)
+Requirement already satisfied: sentencepiece in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 5)) (0.2.1)
+Requirement already satisfied: triton in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 6)) (3.4.0)
+Requirement already satisfied: einops in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 7)) (0.8.1)
+Requirement already satisfied: numpy in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 8)) (2.3.2)
+Requirement already satisfied: pandas in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 9)) (2.3.2)
+Requirement already satisfied: matplotlib in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 10)) (3.10.6)
+Requirement already satisfied: seaborn in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 11)) (0.13.2)
+Requirement already satisfied: pyyaml in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 12)) (6.0.2)
+Requirement already satisfied: tqdm in /root/kvuniv/lib/python3.12/site-packages (from -r env/requirements.txt (line 13)) (4.67.1)
+Requirement already satisfied: filelock in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (3.19.1)
+Requirement already satisfied: huggingface-hub<1.0,>=0.23.2 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (0.34.4)
+Requirement already satisfied: packaging>=20.0 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (25.0)
+Requirement already satisfied: regex!=2019.12.17 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (2025.9.1)
+Requirement already satisfied: requests in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (2.32.5)
+Requirement already satisfied: safetensors>=0.4.1 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (0.6.2)
+Requirement already satisfied: tokenizers<0.20,>=0.19 in /root/kvuniv/lib/python3.12/site-packages (from transformers==4.43.3->-r env/requirements.txt (line 2)) (0.19.1)
+Requirement already satisfied: fsspec>=2023.5.0 in /root/kvuniv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2)) (2025.3.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /root/kvuniv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2)) (4.15.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in /root/kvuniv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers==4.43.3->-r env/requirements.txt (line 2)) (1.1.9)
+Requirement already satisfied: setuptools in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (80.9.0)
+Requirement already satisfied: sympy>=1.13.3 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (1.14.0)
+Requirement already satisfied: networkx in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (3.5)
+Requirement already satisfied: jinja2 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.93)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (9.10.2.21)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (11.3.3.83)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (11.7.3.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.5.8.93)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (2.27.3)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (12.8.93)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /root/kvuniv/lib/python3.12/site-packages (from torch->-r env/requirements.txt (line 1)) (1.13.1.3)
+Requirement already satisfied: psutil in /root/kvuniv/lib/python3.12/site-packages (from accelerate->-r env/requirements.txt (line 3)) (7.0.0)
+Requirement already satisfied: pyarrow>=15.0.0 in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (21.0.0)
+Requirement already satisfied: dill<0.3.9,>=0.3.0 in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (0.3.8)
+Requirement already satisfied: xxhash in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (3.5.0)
+Requirement already satisfied: multiprocess<0.70.17 in /root/kvuniv/lib/python3.12/site-packages (from datasets->-r env/requirements.txt (line 4)) (0.70.16)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /root/kvuniv/lib/python3.12/site-packages (from fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (3.12.15)
+Requirement already satisfied: python-dateutil>=2.8.2 in /root/kvuniv/lib/python3.12/site-packages (from pandas->-r env/requirements.txt (line 9)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /root/kvuniv/lib/python3.12/site-packages (from pandas->-r env/requirements.txt (line 9)) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /root/kvuniv/lib/python3.12/site-packages (from pandas->-r env/requirements.txt (line 9)) (2025.2)
+Requirement already satisfied: contourpy>=1.0.1 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (4.59.2)
+Requirement already satisfied: kiwisolver>=1.3.1 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (1.4.9)
+Requirement already satisfied: pillow>=8 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (11.3.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /root/kvuniv/lib/python3.12/site-packages (from matplotlib->-r env/requirements.txt (line 10)) (3.2.3)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (25.3.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (1.7.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (6.6.4)
+Requirement already satisfied: propcache>=0.2.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (0.3.2)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /root/kvuniv/lib/python3.12/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (1.20.1)
+Requirement already satisfied: idna>=2.0 in /root/kvuniv/lib/python3.12/site-packages (from yarl<2.0,>=1.17.0->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets->-r env/requirements.txt (line 4)) (3.10)
+Requirement already satisfied: six>=1.5 in /root/kvuniv/lib/python3.12/site-packages (from python-dateutil>=2.8.2->pandas->-r env/requirements.txt (line 9)) (1.17.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in /root/kvuniv/lib/python3.12/site-packages (from requests->transformers==4.43.3->-r env/requirements.txt (line 2)) (3.4.3)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /root/kvuniv/lib/python3.12/site-packages (from requests->transformers==4.43.3->-r env/requirements.txt (line 2)) (2.5.0)
+Requirement already satisfied: certifi>=2017.4.17 in /root/kvuniv/lib/python3.12/site-packages (from requests->transformers==4.43.3->-r env/requirements.txt (line 2)) (2025.8.3)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /root/kvuniv/lib/python3.12/site-packages (from sympy>=1.13.3->torch->-r env/requirements.txt (line 1)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /root/kvuniv/lib/python3.12/site-packages (from jinja2->torch->-r env/requirements.txt (line 1)) (3.0.2)
+CUDA: 12.8 PyTorch: 2.8.0+cu128
+CUDA available: True
+Device: NVIDIA H100 NVL
+BF16 supported: True
++ 22:47:24 [full_run.sh:23] source /root/kvuniv/bin/activate
+++ 22:47:24 [activate:37] deactivate nondestructive
+++ 22:47:24 [activate:6] '[' -n '' ']'
+++ 22:47:24 [activate:11] '[' -n '' ']'
+++ 22:47:24 [activate:20] hash -r
+++ 22:47:24 [activate:22] '[' -n '' ']'
+++ 22:47:24 [activate:28] unset VIRTUAL_ENV
+++ 22:47:24 [activate:29] unset VIRTUAL_ENV_PROMPT
+++ 22:47:24 [activate:30] '[' '!' nondestructive = nondestructive ']'
+++ 22:47:24 [activate:40] case "$(uname)" in
++++ 22:47:24 [activate:40] uname
+++ 22:47:24 [activate:49] export VIRTUAL_ENV=/root/kvuniv
+++ 22:47:24 [activate:49] VIRTUAL_ENV=/root/kvuniv
+++ 22:47:24 [activate:53] _OLD_VIRTUAL_PATH=/tmp/.tmpLkXR4Z:/opt/nvm/versions/node/v22.17.0/lib/node_modules/@openai/codex/node_modules/@vscode/ripgrep/bin:/venv/main/bin:/opt/miniforge3/condabin:/opt/nvm/versions/node/v22.17.0/bin:/opt/instance-tools/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ 22:47:24 [activate:54] PATH=/root/kvuniv/bin:/tmp/.tmpLkXR4Z:/opt/nvm/versions/node/v22.17.0/lib/node_modules/@openai/codex/node_modules/@vscode/ripgrep/bin:/venv/main/bin:/opt/miniforge3/condabin:/opt/nvm/versions/node/v22.17.0/bin:/opt/instance-tools/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ 22:47:24 [activate:55] export PATH
+++ 22:47:24 [activate:57] VIRTUAL_ENV_PROMPT='(kvuniv) '
+++ 22:47:24 [activate:58] export VIRTUAL_ENV_PROMPT
+++ 22:47:24 [activate:63] '[' -n '' ']'
+++ 22:47:24 [activate:68] '[' -z '' ']'
+++ 22:47:24 [activate:69] _OLD_VIRTUAL_PS1=
+++ 22:47:24 [activate:70] PS1='((kvuniv) ) '
+++ 22:47:24 [activate:71] export PS1
+++ 22:47:24 [activate:76] hash -r
++ 22:47:24 [full_run.sh:25] export HF_HOME=/workspace/.cache/huggingface
++ 22:47:24 [full_run.sh:25] HF_HOME=/workspace/.cache/huggingface
++ 22:47:24 [full_run.sh:26] export HUGGINGFACE_HUB_CACHE=/workspace/.cache/huggingface/hub
++ 22:47:24 [full_run.sh:26] HUGGINGFACE_HUB_CACHE=/workspace/.cache/huggingface/hub
++ 22:47:24 [full_run.sh:27] export TRANSFORMERS_CACHE=/workspace/.cache/huggingface/transformers
++ 22:47:24 [full_run.sh:27] TRANSFORMERS_CACHE=/workspace/.cache/huggingface/transformers
++ 22:47:24 [full_run.sh:28] export CUDA_DEVICE_MAX_CONNECTIONS=1
++ 22:47:24 [full_run.sh:28] CUDA_DEVICE_MAX_CONNECTIONS=1
++ 22:47:24 [full_run.sh:29] export PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128,expandable_segments:True
++ 22:47:24 [full_run.sh:29] PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128,expandable_segments:True
++ 22:47:24 [full_run.sh:30] mkdir -p /workspace/.cache/huggingface/hub /workspace/.cache/huggingface/transformers
++ 22:47:24 [full_run.sh:32] STEP 'Post-env test: verify critical Python packages and BF16'
++ 22:47:24 [full_run.sh:13] echo
+
+++ 22:47:24 [full_run.sh:13] date -u +%H:%M:%S
++ 22:47:24 [full_run.sh:13] echo '==== [22:47:24] STEP: Post-env test: verify critical Python packages and BF16'
+==== [22:47:24] STEP: Post-env test: verify critical Python packages and BF16
++ 22:47:24 [full_run.sh:33] python -
+Python 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:45:31) [GCC 13.3.0]
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Transformers 4.43.3
+Torch 2.8.0+cu128 CUDA 12.8 CUDA avail True
+Device 0: NVIDIA H100 NVL
+BF16 supported: True
++ 22:47:26 [full_run.sh:47] STEP 'Resolve model IDs from configs/models.yaml'
++ 22:47:26 [full_run.sh:13] echo
+
+++ 22:47:26 [full_run.sh:13] date -u +%H:%M:%S
++ 22:47:26 [full_run.sh:13] echo '==== [22:47:26] STEP: Resolve model IDs from configs/models.yaml'
+==== [22:47:26] STEP: Resolve model IDs from configs/models.yaml
+++ 22:47:26 [full_run.sh:51] python -
++ 22:47:26 [full_run.sh:51] LLAMA_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0
+++ 22:47:26 [full_run.sh:55] python -
++ 22:47:26 [full_run.sh:55] QWEN_MODEL=Qwen/Qwen2.5-7B
++ 22:47:26 [full_run.sh:56] echo 'Using LLAMA_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0'
+Using LLAMA_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0
++ 22:47:26 [full_run.sh:57] echo 'Using QWEN_MODEL=Qwen/Qwen2.5-7B'
+Using QWEN_MODEL=Qwen/Qwen2.5-7B
++ 22:47:26 [full_run.sh:59] STEP 'Pull base models to cache'
++ 22:47:26 [full_run.sh:13] echo
+
+++ 22:47:26 [full_run.sh:13] date -u +%H:%M:%S
++ 22:47:26 [full_run.sh:13] echo '==== [22:47:26] STEP: Pull base models to cache'
+==== [22:47:26] STEP: Pull base models to cache
++ 22:47:26 [full_run.sh:60] python scripts/pull_models.py
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Pulling TinyLlama/TinyLlama-1.1B-Chat-v1.0
+OK: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+Pulling Qwen/Qwen2.5-7B
+Downloading shards:   0%|          | 0/4 [00:00<?, ?it/s]Downloading shards:  25%|██▌       | 1/4 [00:34<01:43, 34.64s/it]Downloading shards:  50%|█████     | 2/4 [01:05<01:04, 32.18s/it]Downloading shards:  75%|███████▌  | 3/4 [01:36<00:31, 31.73s/it]Downloading shards: 100%|██████████| 4/4 [02:04<00:00, 30.24s/it]Downloading shards: 100%|██████████| 4/4 [02:04<00:00, 31.06s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.42s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.55s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.49s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.42s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.45s/it]
+OK: Qwen/Qwen2.5-7B
+Done.
++ 22:50:08 [full_run.sh:62] STEP 'Post-pull test: quick load with trust_remote_code'
++ 22:50:08 [full_run.sh:13] echo
+
+++ 22:50:08 [full_run.sh:13] date -u +%H:%M:%S
++ 22:50:08 [full_run.sh:13] echo '==== [22:50:08] STEP: Post-pull test: quick load with trust_remote_code'
+==== [22:50:08] STEP: Post-pull test: quick load with trust_remote_code
++ 22:50:08 [full_run.sh:63] python -
+/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py:127: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 409, in hf_raise_for_status
+    response.raise_for_status()
+  File "/root/kvuniv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://huggingface.co/meta-llama/Meta-Llama-3.1-8B/resolve/main/config.json
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py", line 402, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1010, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1117, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1658, in _raise_on_head_call_error
+    raise head_call_error
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1546, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1463, in get_hf_file_metadata
+    r = _request_wrapper(
+        ^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 286, in _request_wrapper
+    response = _request_wrapper(
+               ^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 310, in _request_wrapper
+    hf_raise_for_status(response)
+  File "/root/kvuniv/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 426, in hf_raise_for_status
+    raise _format(GatedRepoError, message, response) from e
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-68bcbaa2-05524c21289642d6670e1aed;104928da-a326-43bc-a753-9e905fff84d0)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Meta-Llama-3.1-8B/resolve/main/config.json.
+Access to model meta-llama/Llama-3.1-8B is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 853, in from_pretrained
+    config = AutoConfig.from_pretrained(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/models/auto/configuration_auto.py", line 972, in from_pretrained
+    config_dict, unused_kwargs = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/configuration_utils.py", line 632, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/configuration_utils.py", line 689, in _get_config_dict
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/root/kvuniv/lib/python3.12/site-packages/transformers/utils/hub.py", line 420, in cached_file
+    raise EnvironmentError(
+OSError: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Meta-Llama-3.1-8B.
+401 Client Error. (Request ID: Root=1-68bcbaa2-05524c21289642d6670e1aed;104928da-a326-43bc-a753-9e905fff84d0)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Meta-Llama-3.1-8B/resolve/main/config.json.
+Access to model meta-llama/Llama-3.1-8B is restricted. You must have access to it and be authenticated to access it. Please log in.

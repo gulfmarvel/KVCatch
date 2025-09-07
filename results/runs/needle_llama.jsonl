@@ -1,0 +1,4 @@
+{"hit": 0, "output": "l,l,l,l,", "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "ctx": 2048, "dtype": "bfloat16", "elapsed_s": 2.886810779571533}
+{"hit": 0, "output": "l,l,l,l,", "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "ctx": 2048, "dtype": "bfloat16", "elapsed_s": 2.835601806640625}
+{"hit": 0, "output": "l,l,l,l,", "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "ctx": 2048, "dtype": "bfloat16", "elapsed_s": 2.760838270187378}
+{"hit": 0, "output": "l,l,l,l,", "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0", "ctx": 2048, "dtype": "bfloat16", "elapsed_s": 2.984388589859009}

@@ -1,0 +1,2 @@
+{"backend": "hf", "model": "Qwen/Qwen2.5-7B", "ctx_tokens": 65536, "limit": 4, "rougeL": 0.18902363767809333}
+{"backend": "hf", "model": "NousResearch/Yarn-Llama-2-7b-64k", "ctx_tokens": 65536, "limit": 4, "rougeL": 0.13343433478232938}

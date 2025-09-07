@@ -1,0 +1,2 @@
+{"backend": "vllm", "model": "served-model", "ctx": 65536, "limit": 8, "rougeL": 0.16978977081358623}
+{"backend": "vllm", "model": "served-model", "ctx": 131000, "limit": 8, "rougeL": 0.16978977081358623}

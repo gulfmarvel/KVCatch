@@ -1,0 +1,48 @@
++ 22:40:07 [full_run.sh:15] STEP 'Hardware report'
++ 22:40:07 [full_run.sh:13] echo
+
+++ 22:40:07 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:07 [full_run.sh:13] echo '==== [22:40:07] STEP: Hardware report'
+==== [22:40:07] STEP: Hardware report
++ 22:40:07 [full_run.sh:16] python3 scripts/hw_report.py
+logs/hw_report_20250906T224007Z.json
++ 22:40:07 [full_run.sh:18] STEP 'Auto-configure sweeps for this GPU'
++ 22:40:07 [full_run.sh:13] echo
+
+++ 22:40:07 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:07 [full_run.sh:13] echo '==== [22:40:07] STEP: Auto-configure sweeps for this GPU'
+==== [22:40:07] STEP: Auto-configure sweeps for this GPU
++ 22:40:07 [full_run.sh:19] python3 scripts/auto_configure.py
+Wrote configs/sweeps.auto.yaml with caps: [1073741824, 2147483648, 4294967296, 8589934592, 17179869184, 34359738368, 68719476736]
++ 22:40:07 [full_run.sh:21] STEP 'Create and activate venv; install deps'
++ 22:40:07 [full_run.sh:13] echo
+
+++ 22:40:07 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:07 [full_run.sh:13] echo '==== [22:40:07] STEP: Create and activate venv; install deps'
+==== [22:40:07] STEP: Create and activate venv; install deps
++ 22:40:07 [full_run.sh:22] bash scripts/setup_env.sh
+Using Python: Python 3.12.11
+Requirement already satisfied: pip in /root/kvuniv/lib/python3.12/site-packages (25.0.1)
+Collecting pip
+  Downloading pip-25.2-py3-none-any.whl.metadata (4.7 kB)
+Downloading pip-25.2-py3-none-any.whl (1.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 7.2 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 25.0.1
+    Uninstalling pip-25.0.1:
+      Successfully uninstalled pip-25.0.1
+Successfully installed pip-25.2
+Collecting torch (from -r env/requirements.txt (line 1))
+  Downloading torch-2.8.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (30 kB)
+Collecting transformers==4.43.3 (from -r env/requirements.txt (line 2))
+  Downloading transformers-4.43.3-py3-none-any.whl.metadata (43 kB)
+Collecting accelerate (from -r env/requirements.txt (line 3))
+  Downloading accelerate-1.10.1-py3-none-any.whl.metadata (19 kB)
+Collecting datasets (from -r env/requirements.txt (line 4))
+  Downloading datasets-4.0.0-py3-none-any.whl.metadata (19 kB)
+Collecting sentencepiece (from -r env/requirements.txt (line 5))
+  Downloading sentencepiece-0.2.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+ERROR: Ignored the following yanked versions: 1.0.3
+ERROR: Could not find a version that satisfies the requirement flash-attn==3.0.0.post2 (from versions: 0.2.0, 0.2.1, 0.2.2, 0.2.3, 0.2.4, 0.2.5, 0.2.6.post1, 0.2.7, 0.2.8, 1.0.0, 1.0.1, 1.0.2, 1.0.3.post0, 1.0.4, 1.0.5, 1.0.6, 1.0.7, 1.0.8, 1.0.9, 2.0.0.post1, 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.0.5, 2.0.6, 2.0.6.post2, 2.0.7, 2.0.8, 2.0.9, 2.1.0, 2.1.1, 2.1.2.post3, 2.2.0, 2.2.1, 2.2.2, 2.2.3.post2, 2.2.4, 2.2.4.post1, 2.2.5, 2.3.0, 2.3.1.post1, 2.3.2, 2.3.3, 2.3.4, 2.3.5, 2.3.6, 2.4.0.post1, 2.4.1, 2.4.2, 2.4.3.post1, 2.5.0, 2.5.1.post1, 2.5.2, 2.5.3, 2.5.4, 2.5.5, 2.5.6, 2.5.7, 2.5.8, 2.5.9.post1, 2.6.0.post1, 2.6.1, 2.6.2, 2.6.3, 2.7.0.post2, 2.7.1.post4, 2.7.2.post1, 2.7.3, 2.7.4.post1, 2.8.0.post2, 2.8.1, 2.8.2, 2.8.3)
+ERROR: No matching distribution found for flash-attn==3.0.0.post2

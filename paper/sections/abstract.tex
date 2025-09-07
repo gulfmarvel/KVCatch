@@ -1,0 +1,9 @@
+\begin{abstract}
+We propose a universal law for KV caching in long-context LLMs:
+$y=\alpha\,y_{\text{exact}} + (1-\alpha)[(1-\gamma)L(z)+\gamma N(z)]$,
+with two scalar gates -- an importance gate $\alpha$ and a nonlinearity
+gate $\gamma$ -- and a single budget multiplier $\beta$ enforcing a global KV cap.
+This yields a simple controller that outperforms isolated techniques in
+quality--latency--memory tradeoffs.
+\end{abstract}
+

@@ -1,0 +1,1 @@
+{"hit": 0, "output": " SECRET-42 lorem lorem lorem lorem", "model": "Qwen/Qwen2.5-7B", "ctx": 131072, "dtype": "bfloat16", "elapsed_s": 139.34746885299683}

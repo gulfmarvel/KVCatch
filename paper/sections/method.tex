@@ -1,0 +1,9 @@
+\section{Method}
+\paragraph{Universal law.}
+$y=\alpha\,y_{\text{exact}} + (1-\alpha)[(1-\gamma)L(z)+\gamma N(z)]$,
+where $\alpha=\sigma(w_r \, \text{recency} + w_e \, \Delta H + w_g \, \|\nabla A\|)$
+and $\gamma=\sigma(\theta)$ with penalty $\lambda_\gamma \, \gamma^n$ (typically $n=4$).
+Budgeted control uses a single dual update
+$\beta \leftarrow [\beta + \eta(\mathrm{Mem}-B)]_+$ and
+$m^*=\arg\min_m(\varepsilon_m + \beta b_m)$.
+

@@ -1,0 +1,13 @@
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 12.764824867248535, "tok_s": 5.013778149374268, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 11.294987440109253, "tok_s": 5.6662302936904325, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.2572922706604, "tok_s": 6.239463428673409, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 11.321635246276855, "tok_s": 5.652893650768915, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 11.788146734237671, "tok_s": 5.429182503651523, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.657167673110962, "tok_s": 6.005347946385232, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.539405822753906, "tok_s": 6.072448587360406, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.132816553115845, "tok_s": 6.3161115830444965, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.35902714729309, "tok_s": 6.1781863383497155, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.37121319770813, "tok_s": 6.170927043920278, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.261884689331055, "tok_s": 6.236671131818379, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 10.089735269546509, "tok_s": 6.343080198860017, "hit": 0, "output": " QWERTY-SECRET-4"}
+{"model": "Qwen/Qwen2.5-7B", "arch": "qwen", "ctx": 65536, "new": 64, "elapsed_s": 9.982735395431519, "tok_s": 6.411068456175734, "hit": 0, "output": " QWERTY-SECRET-4"}

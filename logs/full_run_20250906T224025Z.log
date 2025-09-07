@@ -1,0 +1,77 @@
++ 22:40:25 [full_run.sh:15] STEP 'Hardware report'
++ 22:40:25 [full_run.sh:13] echo
+
+++ 22:40:25 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:25 [full_run.sh:13] echo '==== [22:40:25] STEP: Hardware report'
+==== [22:40:25] STEP: Hardware report
++ 22:40:25 [full_run.sh:16] python3 scripts/hw_report.py
+logs/hw_report_20250906T224025Z.json
++ 22:40:26 [full_run.sh:18] STEP 'Auto-configure sweeps for this GPU'
++ 22:40:26 [full_run.sh:13] echo
+
+++ 22:40:26 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:26 [full_run.sh:13] echo '==== [22:40:26] STEP: Auto-configure sweeps for this GPU'
+==== [22:40:26] STEP: Auto-configure sweeps for this GPU
++ 22:40:26 [full_run.sh:19] python3 scripts/auto_configure.py
+Wrote configs/sweeps.auto.yaml with caps: [1073741824, 2147483648, 4294967296, 8589934592, 17179869184, 34359738368, 68719476736]
++ 22:40:26 [full_run.sh:21] STEP 'Create and activate venv; install deps'
++ 22:40:26 [full_run.sh:13] echo
+
+++ 22:40:26 [full_run.sh:13] date -u +%H:%M:%S
++ 22:40:26 [full_run.sh:13] echo '==== [22:40:26] STEP: Create and activate venv; install deps'
+==== [22:40:26] STEP: Create and activate venv; install deps
++ 22:40:26 [full_run.sh:22] bash scripts/setup_env.sh
+Using Python: Python 3.12.11
+Requirement already satisfied: pip in /root/kvuniv/lib/python3.12/site-packages (25.2)
+Collecting torch (from -r env/requirements.txt (line 1))
+  Using cached torch-2.8.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (30 kB)
+Collecting transformers==4.43.3 (from -r env/requirements.txt (line 2))
+  Using cached transformers-4.43.3-py3-none-any.whl.metadata (43 kB)
+Collecting accelerate (from -r env/requirements.txt (line 3))
+  Using cached accelerate-1.10.1-py3-none-any.whl.metadata (19 kB)
+Collecting datasets (from -r env/requirements.txt (line 4))
+  Using cached datasets-4.0.0-py3-none-any.whl.metadata (19 kB)
+Collecting sentencepiece (from -r env/requirements.txt (line 5))
+  Using cached sentencepiece-0.2.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+Collecting flash-attn==2.8.3 (from -r env/requirements.txt (line 6))
+  Downloading flash_attn-2.8.3.tar.gz (8.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 100.2 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> [20 lines of output]
+      Traceback (most recent call last):
+        File "/root/kvuniv/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 389, in <module>
+          main()
+        File "/root/kvuniv/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 373, in main
+          json_out["return_val"] = hook(**hook_input["kwargs"])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/root/kvuniv/lib/python3.12/site-packages/pip/_vendor/pyproject_hooks/_in_process/_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+                 ^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-3gl6lwl_/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 331, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "/tmp/pip-build-env-3gl6lwl_/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+        File "/tmp/pip-build-env-3gl6lwl_/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 512, in run_setup
+          super().run_setup(setup_script=setup_script)
+        File "/tmp/pip-build-env-3gl6lwl_/overlay/lib/python3.12/site-packages/setuptools/build_meta.py", line 317, in run_setup
+          exec(code, locals())
+        File "<string>", line 22, in <module>
+      ModuleNotFoundError: No module named 'torch'
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.

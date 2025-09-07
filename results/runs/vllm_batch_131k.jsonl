@@ -1,0 +1,5 @@
+{"N": 1, "ok": 1, "total": 1, "wall_s": 19.57932209968567, "p50_s": 19.577973127365112, "p99_s": 19.577973127365112, "errors": []}
+{"N": 2, "ok": 2, "total": 2, "wall_s": 38.6419415473938, "p50_s": 38.63716399669647, "p99_s": 38.64028918504715, "errors": []}
+{"N": 4, "ok": 4, "total": 4, "wall_s": 76.33758544921875, "p50_s": 76.32857024669647, "p99_s": 76.33500774383545, "errors": []}
+{"N": 8, "ok": 0, "total": 8, "wall_s": 120.14799928665161, "p50_s": null, "p99_s": null, "errors": ["HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=120)", "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=120)", "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=120)"]}
+{"N": 16, "ok": 0, "total": 16, "wall_s": 120.16104364395142, "p50_s": null, "p99_s": null, "errors": ["HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=120)", "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=120)", "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=120)"]}

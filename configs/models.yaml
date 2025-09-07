@@ -1,0 +1,14 @@
+# Default models.
+# Note: Meta Llama 3.x is gated; for unattended runs use a public
+# LLaMA-architecture model like TinyLlama. You can restore Meta-Llama by
+# setting HUGGING_FACE_HUB_TOKEN and updating this file.
+
+mha_model:
+  id: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+  dtype: bfloat16
+  max_len: 131072
+
+gqa_model:
+  id: Qwen/Qwen2.5-7B
+  dtype: bfloat16
+  max_len: 131072
